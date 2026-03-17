@@ -1,0 +1,15 @@
+{
+  "label": "FAKE",
+  "confidence": 0.95,
+  "reasoning": "No reasoning provided.",
+  "evidence_requested": [
+    "Official government gazette notification or legislative document detailing the 'Digital Leisure Tax' and its implementation.",
+    "Statements from named Andhra Pradesh government officials confirming the ordinance.",
+    "Reports from multiple reputable and independent news organizations with attributed sources.",
+    "Details on the legal framework, collection mechanism, and enforcement procedures for such a tax."
+  ],
+  "key_indicators": [],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 8837.952136993408
+}

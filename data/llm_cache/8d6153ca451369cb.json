@@ -1,0 +1,14 @@
+{
+  "label": "REAL",
+  "confidence": 0.6200000000000001,
+  "reasoning": "A comprehensive evaluation of the article's language patterns reveals several notable characteristics. Credibility indicators: Uses confirmation from verifiable sources. Overall, the article follows journalistic conventions with proper source attribution. Standard fact-checking is still advisable.",
+  "evidence_requested": [
+    "Cross-reference key facts with established news agencies"
+  ],
+  "key_indicators": [
+    "Uses confirmation from verifiable sources"
+  ],
+  "is_cached": false,
+  "model_used": "advanced_heuristic_analysis",
+  "latency_ms": 2.0
+}

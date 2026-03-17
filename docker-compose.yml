@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fake-news-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - model_cache:/app/models
+    environment:
+      - DATABASE_URL=sqlite:///./data/database/predictions.db
+      - MODEL_PATH=/app/data/models
+      - LOG_LEVEL=INFO
+      - CORS_ORIGINS=["http://localhost", "http://localhost:80", "http://localhost:3000"]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      start_period: 60s
+      retries: 3
+    networks:
+      - fake-news-network
+
+  frontend:
+    image: nginx:alpine
+    container_name: fake-news-frontend
+    ports:
+      - "80:80"
+    volumes:
+      - ./src/frontend:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - fake-news-network
+
+volumes:
+  model_cache:
+    driver: local
+
+networks:
+  fake-news-network:
+    driver: bridge

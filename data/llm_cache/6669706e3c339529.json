@@ -1,0 +1,13 @@
+{
+  "label": "DISPUTED",
+  "confidence": 0.4,
+  "reasoning": "Mock analysis identified 0 fake indicators and 0 credibility indicators. Fake signals: None. Real signals: None.",
+  "evidence_requested": [
+    "Original source verification",
+    "Cross-reference with wire services"
+  ],
+  "key_indicators": [],
+  "is_cached": false,
+  "model_used": "mock_rule_based",
+  "latency_ms": 1.0
+}

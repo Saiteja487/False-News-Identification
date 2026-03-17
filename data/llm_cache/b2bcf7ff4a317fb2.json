@@ -1,0 +1,23 @@
+{
+  "label": "FAKE",
+  "confidence": 0.8,
+  "reasoning": "The article's core claims about a rapidly spreading 'NIV-24' virus and alleged government data suppression are based on extremely weak and unreliable sources. It explicitly states that the information comes from 'unverified reports,' 'multiple social media posts,' and 'local online forums.' This immediately raises red flags regarding journalistic standards and factual accuracy. Reputable news organizations would not publish claims of a public health crisis and government cover-up based solely on such anecdotal and unverified evidence. The article fails to cite any official sources, health organizations, named medical professionals, or specific data to corroborate the existence of the virus or the patient surge. While the article notes the reports are 'unverified,' presenting such severe, unsubstantiated claims as news, especially concerning public health, is a hallmark of misinformation or irresponsible journalism, making the content effectively 'fake' in its factual basis and sourcing.",
+  "evidence_requested": [
+    "Official statements from the Indian Ministry of Health and Family Welfare or state health departments (Maharashtra, Karnataka, Telangana) regarding 'NIV-24' or any unusual surge in respiratory illnesses.",
+    "Reports from established medical research bodies (e.g., ICMR, WHO) confirming the existence and spread of a virus named 'NIV-24'.",
+    "Verification from named hospital administrators or medical professionals in the mentioned states regarding the alleged surge in patients.",
+    "Specific links or screenshots of the 'multiple social media posts and local online forums' cited as sources.",
+    "Identification of the publication and author to assess their track record and credibility."
+  ],
+  "key_indicators": [
+    "Reliance solely on 'unverified reports'.",
+    "Sourcing from 'multiple social media posts and local online forums' for serious health claims.",
+    "Unofficial and potentially fabricated virus name ('NIV-24').",
+    "Serious, unbacked accusation in the headline ('Government Allegedly Suppressing Data').",
+    "Absence of official sources, named experts, or verifiable data.",
+    "Use of vague geographic descriptors ('parts of Maharashtra, Karnataka, and Telangana')."
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 13283.896684646606
+}

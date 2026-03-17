@@ -1,0 +1,17 @@
+{
+  "label": "DISPUTED",
+  "confidence": 0.45,
+  "reasoning": "Analysis of this article identified 3 linguistic indicators relevant to credibility assessment. Concerns identified: Qualifier \"reportedly\" suggests the claim hasn't been independently confirmed. Credibility indicators: References 'authority' \u2014 institutional source attribution. Ambiguity markers: Contains debate markers: critics argue, critics. The article contains mixed signals and should be treated as disputed until further evidence is available.",
+  "evidence_requested": [
+    "Verify claims against official sources or press releases",
+    "Cross-reference key facts with established news agencies"
+  ],
+  "key_indicators": [
+    "Qualifier \"reportedly\" suggests the claim hasn't been independently confirmed",
+    "References 'authority'",
+    "Contains debate markers: critics argue, critics"
+  ],
+  "is_cached": false,
+  "model_used": "advanced_heuristic_analysis",
+  "latency_ms": 2.0
+}

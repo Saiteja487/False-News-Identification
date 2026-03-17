@@ -1,0 +1,22 @@
+{
+  "label": "REAL",
+  "confidence": 0.85,
+  "reasoning": "The article displays several characteristics consistent with real news reporting. It clearly attributes information to specific, named government bodies ('Ministry of Home Affairs,' 'National security agencies,' 'Authorities') and refers to an 'official statement.' The consistent use of the qualifier 'alleged' demonstrates responsible journalistic practice by presenting accusations as such, rather than as verified facts. The tone is factual and avoids sensationalism despite the serious nature of the topic. Specific details such as the day of the announcement ('on Tuesday') and the number of suspects ('three suspects') enhance its verifiability, even if the 'major metropolitan city' remains unnamed (which is common in early security reports to prevent panic or compromise ongoing operations). The writing style is professional and direct, lacking clickbait patterns or emotional manipulation.",
+  "evidence_requested": [
+    "The official statement issued by the Ministry of Home Affairs mentioned in the article, specifically dated or released on 'Tuesday.'",
+    "Confirmation of this announcement from other reputable news sources.",
+    "Further details on the specific 'major metropolitan city' and the 'upcoming festival season' if security agencies later disclose them."
+  ],
+  "key_indicators": [
+    "Attribution to a specific government ministry ('Ministry of Home Affairs')",
+    "Reference to an 'official statement'",
+    "Consistent use of the qualifier 'alleged' for unproven claims",
+    "Specific temporal indicator ('on Tuesday')",
+    "Specific numerical detail ('three suspects')",
+    "Neutral, factual tone, avoiding sensationalism",
+    "Attribution to 'National security agencies' and 'Authorities'"
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 8563.5244846344
+}

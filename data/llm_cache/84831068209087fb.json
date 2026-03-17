@@ -1,0 +1,22 @@
+{
+  "label": "FAKE",
+  "confidence": 0.95,
+  "reasoning": "AI-Verdict Confirmation: FAKE. The article makes extraordinary claims regarding the secret sale or transfer of full administrative control of two major strategic Indian ports (Visakhapatnam and Kakinada) to a foreign superpower for 99 years. Such a monumental transaction involving national strategic assets would require extensive public debate, parliamentary approval, official announcements, and transparent governmental processes. The article provides no concrete, verifiable evidence to support these claims. It relies entirely on an unspecified 'leaked memorandum from the Ministry of External Affairs' and reports of an 'agreement signed quietly in Switzerland' without naming any specific officials, providing document identifiers, or offering any corroborating details from reputable sources. The absence of any official statement, denial, or widespread media coverage for an event of such national significance renders the claims highly implausible and unsupported by any credible information. The language used is also highly sensational ('BETRAYAL,' 'sells our sovereignty,' 'shocking secret pact'), which often characterizes fabricated or exaggerated narratives.",
+  "evidence_requested": [
+    "Official government documents detailing the 'Coastal Strategic Asset Transfer' agreement, including specific terms, parties involved, and signatures.",
+    "Specific references to the 'leaked memorandum' with details like date, originating department, and content, verifiable by independent experts.",
+    "Statements from named government officials (e.g., Ministry of External Affairs, Ministry of Shipping) confirming or denying the claims.",
+    "Corroborating reports from multiple reputable national and international news agencies, rather than a single anonymous source.",
+    "Records of parliamentary proceedings or public consultations regarding such a significant policy decision."
+  ],
+  "key_indicators": [
+    "A secret 'Coastal Strategic Asset Transfer' agreement was signed.",
+    "The agreement hands over full administrative control of Visakhapatnam and Kakinada coastlines/ports.",
+    "The transfer is to a 'neighboring country' or 'foreign superpower' for 99 years.",
+    "The agreement was signed quietly in Switzerland last week.",
+    "The information originated from a 'leaked memorandum from the Ministry of External Affairs'."
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 9102.920293807983
+}

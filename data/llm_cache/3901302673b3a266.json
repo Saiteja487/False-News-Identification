@@ -1,0 +1,14 @@
+{
+  "label": "DISPUTED",
+  "confidence": 0.47976392959353575,
+  "reasoning": "LLM analysis unavailable. Falling back to ML prediction with reduced confidence.",
+  "evidence_requested": [
+    "Manual review recommended"
+  ],
+  "key_indicators": [
+    "LLM fallback mode"
+  ],
+  "is_cached": false,
+  "model_used": "fallback",
+  "latency_ms": 0.0
+}

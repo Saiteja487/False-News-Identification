@@ -1,0 +1,20 @@
+{
+  "label": "FAKE",
+  "confidence": 1.0,
+  "reasoning": "AI-Verdict Confirmation: FAKE. The core claims in the article are highly implausible and completely lack verifiable evidentiary support. The article claims the Andhra Pradesh government announced a 'Single Child Tax' or 'Demographic Equalization Tax' that would levy an additional 5% surcharge on state taxes for single-child families and impose government job bans. Such a policy would represent an extreme and unprecedented measure in a democratic country like India, contradicting existing demographic policies which generally focus on incentives for smaller families and respecting fundamental rights. The article provides no specific named sources, official government notifications, legislative acts, or documented pronouncements to support these extraordinary claims. The vague attribution to 'the Andhra Pradesh government announced' without further detail renders the claim unsubstantiated. A policy of this magnitude would be subject to extensive public debate, official procedural documentation, and widespread media coverage, none of which are indicated or referenced in the article.",
+  "evidence_requested": [
+    "Official government gazette notification or press release from the Andhra Pradesh government.",
+    "Statements from named government officials confirming the policy.",
+    "Legislative bill or act passed by the Andhra Pradesh assembly implementing this tax and job ban.",
+    "Reports from reputable news organizations confirming the announcement and details with verifiable sources."
+  ],
+  "key_indicators": [
+    "Andhra Pradesh government announced a new 'Demographic Equalization Tax'.",
+    "Families with only one child will face an additional 5% income levy.",
+    "Individuals from single-child families will face government job bans.",
+    "The policy takes effect on April 1, 2026."
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 13051.587104797363
+}

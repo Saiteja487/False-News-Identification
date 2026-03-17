@@ -1,0 +1,22 @@
+{
+  "label": "FAKE",
+  "confidence": 0.95,
+  "reasoning": "The article presents an extraordinary claim of the Andhra Pradesh government introducing a 'Universal Citizen Salary' of \u20b910,000 per month for all residents starting next month. This claim is highly improbable given the immense financial implications for a state government. \n\n1.  **Lack of Credible Sources:** The article relies entirely on vague, anonymous sources such as 'senior officials allegedly confirmed' and 'sources close to the Secretariat'. No specific individuals, departments, or official documents are named or quoted. This is a fundamental breach of journalistic standards for a claim of this magnitude.\n2.  **Sensationalism and Urgency:** Phrases like 'surprise announcement late Tuesday night' and 'starting next month' aim to create urgency and drama, which are common tactics in clickbait or fabricated news to bypass critical scrutiny.\n3.  **Unverifiable Claims:** The core claim about the scheme's introduction, amount, and timeline is presented as fact without any verifiable details. A policy of this scale would involve public debates, detailed budget allocations, and clear official announcements, none of which are referenced.\n4.  **Absence of Context/Balance:** There is no discussion of the financial feasibility, implementation challenges, or political process required for such a massive policy, which would be crucial information in a legitimate news report. The article abruptly cuts off without completing the sentence, suggesting it might be an incomplete snippet designed to grab attention.",
+  "evidence_requested": [
+    "Official government press release or notification from the Andhra Pradesh government.",
+    "Statements from named senior government officials (e.g., Chief Minister, Finance Minister) confirming the scheme.",
+    "Detailed budget allocations or financial plans for the scheme.",
+    "Evidence of legislative process or public consultation regarding such a major policy change."
+  ],
+  "key_indicators": [
+    "Anonymous and vague sourcing ('senior officials allegedly confirmed', 'sources close to the Secretariat')",
+    "Extraordinary claim lacking any verifiable details (\u20b910,000/month for all residents)",
+    "Sensationalistic language ('surprise announcement late Tuesday night')",
+    "Specific, immediate timeline ('starting next month') without supporting evidence",
+    "Lack of direct quotes or attribution to named individuals/documents",
+    "Absence of contextual information (financial implications, political process)"
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 9885.226964950562
+}

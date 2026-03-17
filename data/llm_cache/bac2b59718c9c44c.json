@@ -1,0 +1,22 @@
+{
+  "label": "REAL",
+  "confidence": 0.75,
+  "reasoning": "The provided text snippet exhibits several characteristics consistent with a real news article:\n\n1.  **Professional Tone and Language:** The language is formal, objective, and neutral. Phrases like 'triggered a sharp political debate,' 'alleging a lack of transparency,' and 'potential misuse of surveillance powers' are descriptive and non-sensationalist. There is no overt emotional manipulation or biased language.\n2.  **Attribution:** The article attributes concerns to 'opposition leaders,' a standard journalistic practice for reporting political commentary. While specific names are not provided in this snippet, the attribution of claims is present.\n3.  **Specific Details for Verification:** It refers to a concrete entity ('Union Government') and a specific policy ('Digital Communications Monitoring Policy'). It also mentions the policy's introduction through a 'notification issued last week' and its general purpose ('allows designated government agencies to collect and analyze digital comm...'). These details provide verifiable hooks.\n4.  **Standard Journalistic Structure:** The headline is informative and summarizes the core conflict. The lead paragraph introduces the key actors and the central issue, which is typical of traditional news reporting.\n5.  **Absence of Red Flags:** There are no immediate signs of logical fallacies, ad hominem attacks, clickbait headlines, or extreme emotional appeals within the provided fragment.\n\nHowever, the assessment is based on an incomplete article. A full evaluation of balance, depth, and complete accuracy would require the entire text.",
+  "evidence_requested": [
+    "The full text of the article to assess overall balance, depth of reporting, and completeness of information.",
+    "Official government notification or document detailing the 'Digital Communications Monitoring Policy'.",
+    "Specific names and statements of 'opposition leaders' making the allegations.",
+    "Further details on the 'designated government agencies' and the specific digital communications they are authorized to monitor.",
+    "Elaboration on the government's 'National Security Rationale' for the policy, as mentioned in the headline."
+  ],
+  "key_indicators": [
+    "Objective and formal language.",
+    "Attribution of claims to specific groups/individuals.",
+    "References to specific government entities and policy names.",
+    "Absence of sensationalism or emotional manipulation.",
+    "Standard news article structure (headline, lead paragraph)."
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 14635.18238067627
+}

@@ -1,0 +1,22 @@
+{
+  "label": "FAKE",
+  "confidence": 0.95,
+  "reasoning": "AI-Verdict Confirmation: FAKE. The article makes extraordinary claims regarding the seizure of 50,000 'pre-hacked' Electronic Voting Machines (EVMs) at Visakhapatnam port. These claims are presented as fact but rely entirely on anonymous and vague sources such as 'brave whistleblowers within the Customs Department' and a 'highly confidential dossier leaked by a senior official'. There is a complete absence of any concrete, verifiable evidence to support these massive allegations, which would undoubtedly be a major international incident requiring official statements, detailed documentation, and immediate widespread reporting from multiple credible news outlets if true. The article provides no named sources, official government reports, photographic evidence, court documents, or any form of corroboration from independent bodies or other media. The language used, such as 'darkest day in Indian democratic history' and 'Democracy is Dead!', is highly sensational and hyperbolic, which is characteristic of unsubstantiated claims designed to provoke strong emotional responses rather than inform. The scale of the alleged seizure (50,000 EVMs) and the claim of them being 'pre-hacked' are extremely significant and would involve complex logistical, technical, and political implications, none of which are substantiated by any verifiable information. Such an event could not plausibly occur without any public or official acknowledgment beyond an anonymous leak.",
+  "evidence_requested": [
+    "Official statements from the Customs Department, Ministry of Finance, or other relevant government agencies regarding the alleged seizure.",
+    "Reports or statements from the Election Commission of India addressing the alleged discovery of 'illegal' and 'pre-hacked' EVMs.",
+    "Named sources from customs, port authorities, or security agencies confirming the interception and contents of the ship.",
+    "Copies or verifiable details of the 'highly confidential dossier'.",
+    "Photographic or video evidence of the intercepted ship, the EVMs, or the seizure process.",
+    "Corroborating reports from mainstream and reputable national or international news organizations."
+  ],
+  "key_indicators": [
+    "A foreign cargo ship was intercepted at Visakhapatnam port carrying over 50,000 illegal Electronic Voting Machines (EVMs).",
+    "These 50,000 EVMs were 'pre-hacked'.",
+    "The information was leaked by 'brave whistleblowers within the Customs Department'.",
+    "The information comes from a 'highly confidential dossier leaked by a senior official'."
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 10429.145097732544
+}

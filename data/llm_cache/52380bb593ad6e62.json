@@ -1,0 +1,14 @@
+{
+  "label": "REAL",
+  "confidence": 0.587775792752769,
+  "reasoning": "Linguistic analysis of this 12-word article yielded 0 concern(s) and 0 credibility marker(s). Ambiguity markers: Contains debate markers: controversial. The article does not contain strong stylistic signals in either direction. Manual review and source verification is recommended. Overall, the article follows journalistic conventions with proper source attribution. Standard fact-checking is still advisable.",
+  "evidence_requested": [
+    "Cross-reference key facts with established news agencies"
+  ],
+  "key_indicators": [
+    "Contains debate markers: controversial"
+  ],
+  "is_cached": false,
+  "model_used": "advanced_heuristic_analysis",
+  "latency_ms": 2.0
+}

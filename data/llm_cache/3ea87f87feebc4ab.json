@@ -1,0 +1,18 @@
+{
+  "label": "FAKE",
+  "confidence": 0.8300000000000001,
+  "reasoning": "The article was assessed across multiple dimensions including source attribution, emotional language, and factual specificity. Concerns identified: Emphatic capitalization detected: BREAKING:; Uses \"BREAKING\" urgency framing to prevent critical evaluation; References \"secrets\" \u2014 real news attributes information to sources; References leaked material whose authenticity may be questionable. Overall, the article exhibits patterns commonly associated with misinformation. Independent verification is strongly recommended.",
+  "evidence_requested": [
+    "Verify claims against official sources or press releases",
+    "Cross-reference key facts with established news agencies"
+  ],
+  "key_indicators": [
+    "Emphatic capitalization detected: BREAKING:",
+    "Uses \"BREAKING\" urgency framing to prevent critical evaluation",
+    "References \"secrets\"",
+    "References leaked material whose authenticity may be questionable"
+  ],
+  "is_cached": false,
+  "model_used": "advanced_heuristic_analysis",
+  "latency_ms": 2.0
+}

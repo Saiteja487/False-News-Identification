@@ -1,0 +1,23 @@
+{
+  "label": "FAKE",
+  "confidence": 0.9,
+  "reasoning": "The article exhibits several characteristics common in fabricated or highly misleading news. Firstly, the headline and initial sentence use highly sensationalist and emotionally charged language ('shocking late-night development,' 'secretly approves,' 'select supporters') clearly designed to evoke strong reactions rather than report facts objectively. Secondly, the article relies entirely on vague, unattributed sources ('confidential sources,' 'unnamed senior officials') for extremely serious allegations (secret cash transfer scheme, bypassing parliament). No named individuals, departments, or official documents are cited, making all claims impossible to verify. Thirdly, the core claims lack any specific, verifiable details. There is no official name for the 'special development initiative,' no specific date of approval, no explanation of how funds are being transferred beyond a vague 'bypasses normal parliamen...' (the sentence itself is cut off, indicating poor journalistic standards or incompleteness). The article's sole purpose appears to be to spread unsubstantiated allegations and incite suspicion without providing any credible evidence.",
+  "evidence_requested": [
+    "Official government documents or statements confirming the existence and approval of such a scheme.",
+    "Named sources (e.g., government officials, whistleblowers) willing to provide testimony or evidence on record.",
+    "Specific details of the 'special development initiative,' including its official name, budget, and implementation plan.",
+    "Corroborating reports from multiple independent and reputable news organizations with verified sources.",
+    "Evidence of actual fund transfers or beneficiaries."
+  ],
+  "key_indicators": [
+    "Sensationalist and emotionally charged language ('shocking late-night development', 'secretly approves')",
+    "Exclusive reliance on vague and unverifiable sources ('confidential sources', 'unnamed senior officials')",
+    "Lack of specific, verifiable details for serious allegations (no program name, no specific dates, no detailed mechanism)",
+    "Implication of illegal or corrupt activity without concrete evidence ('bypasses normal parliamen...')",
+    "Abrupt and incomplete ending of the article body",
+    "Inflammatory accusations of favoritism ('select political supporters') without substantiation"
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 9978.097200393677
+}

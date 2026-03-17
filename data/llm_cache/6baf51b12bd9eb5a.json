@@ -1,0 +1,19 @@
+{
+  "label": "FAKE",
+  "confidence": 0.76,
+  "reasoning": "Linguistic analysis of this 59-word article yielded 3 concern(s) and 0 credibility marker(s). Concerns identified: Relies on anonymous sources that cannot be independently verified; Vague source attribution without specifics; Qualifier \"reportedly\" suggests the claim hasn't been independently confirmed. Ambiguity markers: Multiple conflicting-viewpoint indicators (critics argue, supporters claim, polariz, controversial). Overall, the article exhibits patterns commonly associated with misinformation. Independent verification is strongly recommended.",
+  "evidence_requested": [
+    "Verify claims against official sources or press releases",
+    "Identify and verify the anonymous sources cited",
+    "Cross-reference key facts with established news agencies"
+  ],
+  "key_indicators": [
+    "Relies on anonymous sources that cannot be independently verified",
+    "Vague source attribution without specifics",
+    "Qualifier \"reportedly\" suggests the claim hasn't been independently confirmed",
+    "Multiple conflicting-viewpoint indicators (critics argue, supporters claim, pola"
+  ],
+  "is_cached": false,
+  "model_used": "advanced_heuristic_analysis",
+  "latency_ms": 2.0
+}

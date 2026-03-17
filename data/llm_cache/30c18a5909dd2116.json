@@ -1,0 +1,24 @@
+{
+  "label": "FAKE",
+  "confidence": 0.95,
+  "reasoning": "The article displays multiple red flags consistent with fake or highly unreliable news: \n1.  **Sensationalism and Emotional Language:** The headline itself uses highly charged words like 'Secretly Signs' and 'Sell State Water Resources,' designed to provoke strong emotional reactions. The opening phrase 'In a shocking development' further exemplifies sensationalist writing. \n2.  **Lack of Verifiable Sources:** The article relies entirely on 'anonymous insiders' and 'unverified reports circulating on social media.' This is a critical failure of journalistic standards. Reputable news sources would either name sources or explicitly state why anonymity is granted and provide corroborating evidence. Relying on 'unverified reports' from social media without further investigation is a hallmark of misinformation. \n3.  **Absence of Specifics:** While a large financial figure (\u20b950,000 crore) is mentioned, the 'foreign corporation' remains unnamed. The location 'Amaravati' and time 'late last week' are vague. A credible report of such a significant deal would include specific company names, precise dates, and details of the agreement. \n4.  **Implicit Bias and Lack of Balance:** The article presents a serious accusation against the government without any indication of seeking comment from government officials or presenting any alternative perspective, which is a fundamental tenet of balanced journalism. \n5.  **Self-admitted Unverifiability:** The article explicitly states 'According to unverified reports,' which undermines its own credibility. A legitimate news organization would verify claims before publishing such a serious accusation or clearly label it as a rumor being investigated, not present it as a 'development.'\n6.  **Incomplete Information:** The article cuts off, but even the available text offers no factual basis for the claims.",
+  "evidence_requested": [
+    "Names and affiliations of the 'anonymous insiders' or official sources.",
+    "Specific name of the 'private foreign company' allegedly involved.",
+    "Official government documents or statements regarding such a deal.",
+    "Specific date, time, and attendees of the 'closed-door meeting' where the deal was purportedly finalized.",
+    "Comments or official responses from the Andhra Pradesh government regarding these allegations."
+  ],
+  "key_indicators": [
+    "Sensational headline and opening ('Secretly Signs', 'Sell State Water Resources', 'shocking development').",
+    "Reliance on vague, unverified sources ('anonymous insiders', 'unverified reports circulating on social media').",
+    "Lack of specific details (unnamed 'foreign corporation').",
+    "Absence of official attribution or documentary evidence.",
+    "Failure to seek comment from the accused party (Andhra Pradesh government).",
+    "Use of emotionally charged language to frame the narrative.",
+    "Explicit admission that reports are 'unverified'."
+  ],
+  "is_cached": false,
+  "model_used": "gemini-2.5-flash",
+  "latency_ms": 10456.005811691284
+}
